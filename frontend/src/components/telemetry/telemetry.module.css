@@ -1,0 +1,186 @@
+/* Luminous Indigo Neumorphic Video Player & Virtual Lane Telemetry Stage */
+
+.laneStage {
+  position: relative;
+  min-height: 148px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at 50% 45%, var(--accent-primary-soft), transparent 72%),
+    var(--bg-control);
+  box-shadow: var(--neu-inset);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 760px;
+  overflow: hidden;
+}
+
+.lanePlane {
+  width: 88%;
+  height: 118px;
+  position: relative;
+  transform: rotateX(54deg) rotateZ(-8deg);
+  transform-style: preserve-3d;
+  border: 1px solid rgba(64, 61, 168, 0.24);
+  border-radius: 10px;
+  background-image: linear-gradient(90deg, rgba(116, 123, 140, 0.1) 1px, transparent 1px),
+    linear-gradient(0deg, rgba(116, 123, 140, 0.1) 1px, transparent 1px);
+  background-size: 26px 24px;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.laneStage:hover .lanePlane {
+  transform: rotateX(48deg) rotateZ(-4deg) scale(1.03);
+}
+
+.virtualLine3d {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 50%;
+  height: 2.5px;
+  background: linear-gradient(90deg, transparent, var(--accent-primary), var(--accent-violet), transparent);
+  box-shadow: 0 0 10px rgba(64, 61, 168, 0.35);
+  transform: translateZ(6px);
+}
+
+.laneArrowAB,
+.laneArrowBA {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 6px;
+  transform: translateZ(10px);
+}
+
+.laneArrowAB {
+  left: 14%;
+  top: 16%;
+  color: var(--accent-primary);
+  background: var(--pastel-indigo);
+}
+
+.laneArrowBA {
+  right: 14%;
+  bottom: 16%;
+  color: #a9690c;
+  background: var(--pastel-amber);
+}
+
+[data-theme='dark'] .laneArrowBA {
+  color: var(--status-warning);
+}
+
+.vehicleNode3d {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -56%) translateZ(26px) rotateX(-24deg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+  transition: transform 260ms ease;
+}
+
+.laneStage:hover .vehicleNode3d {
+  transform: translate(-50%, -62%) translateZ(34px) rotateX(-20deg);
+}
+
+.stageCaption {
+  position: absolute;
+  left: 12px;
+  bottom: 8px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  color: var(--text-secondary);
+}
+
+/* Live WebRTC Video Stage Framed in Soft Neumorphic Card */
+.playerStage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #13151f;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  box-shadow: var(--neu-inset);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.playerStage[data-player-phase='unavailable'],
+.playerStage[data-player-phase='idle'] {
+  background: linear-gradient(145deg, var(--bg-panel-elevated) 0%, var(--bg-control) 100%);
+}
+
+.videoElement {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  background-color: #0e1017;
+}
+
+.playerHudTop {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.playerHudPill {
+  background: rgba(23, 25, 39, 0.78);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  border-radius: var(--radius-pill);
+  padding: 0.22rem 0.64rem;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.playerFallback {
+  padding: 1.8rem 1.4rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.62rem;
+  max-width: 440px;
+}
+
+.playerControlsBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding-top: 0.78rem;
+  flex-wrap: wrap;
+}
+
+.playerTelemetryRow {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}

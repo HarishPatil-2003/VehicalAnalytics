@@ -1,0 +1,225 @@
+{
+  "segmentation_eval": {
+    "val": {
+      "split": "val",
+      "images_evaluated": 401,
+      "images_with_gt_body": 385,
+      "valid_mask_count": 400,
+      "valid_mask_rate": 0.9975,
+      "painted_body_iou": 0.8349,
+      "painted_body_precision": 0.8621,
+      "painted_body_recall": 0.9635,
+      "painted_body_f1": 0.91,
+      "excluded_part_iou": 0.8187,
+      "mean_inference_ms": 71.34
+    },
+    "test": {
+      "split": "test",
+      "images_evaluated": 276,
+      "images_with_gt_body": 266,
+      "valid_mask_count": 275,
+      "valid_mask_rate": 0.9964,
+      "painted_body_iou": 0.8402,
+      "painted_body_precision": 0.8697,
+      "painted_body_recall": 0.9612,
+      "painted_body_f1": 0.9132,
+      "excluded_part_iou": 0.8133,
+      "mean_inference_ms": 77.7
+    }
+  },
+  "masked_color_test_split": {
+    "samples": 276,
+    "accuracy": 0.8333,
+    "macro_f1": 0.7867,
+    "per_class": {
+      "Black": {
+        "support": 37,
+        "precision": 0.7222,
+        "recall": 0.7027,
+        "f1": 0.7123
+      },
+      "Blue": {
+        "support": 29,
+        "precision": 0.9583,
+        "recall": 0.7931,
+        "f1": 0.8679
+      },
+      "Brown": {
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.5714,
+        "f1": 0.7273
+      },
+      "Green": {
+        "support": 9,
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1": 0.8889
+      },
+      "Grey": {
+        "support": 29,
+        "precision": 0.7308,
+        "recall": 0.6552,
+        "f1": 0.6909
+      },
+      "Orange": {
+        "support": 4,
+        "precision": 0.4286,
+        "recall": 0.75,
+        "f1": 0.5455
+      },
+      "Pink": {
+        "support": 9,
+        "precision": 0.8,
+        "recall": 0.8889,
+        "f1": 0.8421
+      },
+      "Purple": {
+        "support": 6,
+        "precision": 0.8,
+        "recall": 0.6667,
+        "f1": 0.7273
+      },
+      "Red": {
+        "support": 48,
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "f1": 0.9167
+      },
+      "White": {
+        "support": 84,
+        "precision": 0.8667,
+        "recall": 0.9286,
+        "f1": 0.8966
+      },
+      "Yellow": {
+        "support": 14,
+        "precision": 0.7647,
+        "recall": 0.9286,
+        "f1": 0.8387
+      }
+    },
+    "top_confusions": [
+      {
+        "gt": "Grey",
+        "pred": "Black",
+        "count": 5
+      },
+      {
+        "gt": "Grey",
+        "pred": "White",
+        "count": 5
+      },
+      {
+        "gt": "Black",
+        "pred": "Grey",
+        "count": 4
+      },
+      {
+        "gt": "Black",
+        "pred": "White",
+        "count": 3
+      },
+      {
+        "gt": "Blue",
+        "pred": "Black",
+        "count": 3
+      },
+      {
+        "gt": "White",
+        "pred": "Grey",
+        "count": 3
+      },
+      {
+        "gt": "Black",
+        "pred": "Red",
+        "count": 2
+      },
+      {
+        "gt": "Blue",
+        "pred": "White",
+        "count": 2
+      }
+    ],
+    "confidence_gated_unknown_count": 11,
+    "confidence_gated_coverage": 0.9601,
+    "confidence_gated_accepted_accuracy": 0.8415,
+    "mean_classifier_ms": 6.153,
+    "excluded_pixel_invariance_failures": 0
+  },
+  "external_zero_shot_e2e": {
+    "samples": 0,
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "per_class": {},
+    "top_confusions": [],
+    "total_images": 77,
+    "invalid_or_unknown_masks": 77,
+    "invalid_mask_reasons": {
+      "empty_body_mask": 77
+    },
+    "confidence_gated_unknown": 0,
+    "confidence_gated_accepted_accuracy": 0.0
+  },
+  "traffic_mp4_pipeline": {
+    "total_frames_processed": 377,
+    "frames_with_detections": 111,
+    "confirmed_tracks": 4,
+    "total_crossings": 4,
+    "a_to_b_count": 2,
+    "b_to_a_count": 2,
+    "avg_inference_ms": 139.78,
+    "avg_tracking_ms": 0.2,
+    "avg_color_ms": 35.16,
+    "avg_processing_fps": 5.36,
+    "valid_color_observations": 87,
+    "unknown_color_observations": 61,
+    "track_colors": {
+      "1": {
+        "track_id": 1,
+        "aggregated_color": "White",
+        "aggregated_confidence": 0.7819,
+        "valid_samples": 21,
+        "total_observations": 34
+      },
+      "2": {
+        "track_id": 2,
+        "aggregated_color": "Blue",
+        "aggregated_confidence": 0.3922,
+        "valid_samples": 17,
+        "total_observations": 42
+      },
+      "3": {
+        "track_id": 3,
+        "aggregated_color": "Red",
+        "aggregated_confidence": 0.9418,
+        "valid_samples": 34,
+        "total_observations": 46
+      },
+      "4": {
+        "track_id": 4,
+        "aggregated_color": "White",
+        "aggregated_confidence": 0.7992,
+        "valid_samples": 1,
+        "total_observations": 1
+      },
+      "5": {
+        "track_id": 5,
+        "aggregated_color": "Unknown",
+        "aggregated_confidence": 0.0,
+        "valid_samples": 0,
+        "total_observations": 1
+      },
+      "6": {
+        "track_id": 6,
+        "aggregated_color": "White",
+        "aggregated_confidence": 0.6695,
+        "valid_samples": 14,
+        "total_observations": 24
+      }
+    },
+    "output_video_path": "C:\\Users\\haris\\OneDrive\\Desktop\\ElansoleAssignment\\Vehicle-Analytics\\videos\\output\\traffic_color_annotated.mp4",
+    "output_codec": "mp4v",
+    "debug_artifacts_dir": "C:\\Users\\haris\\OneDrive\\Desktop\\ElansoleAssignment\\Vehicle-Analytics\\artifacts\\phase5_debug"
+  }
+}

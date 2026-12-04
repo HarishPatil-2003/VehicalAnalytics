@@ -1,0 +1,54 @@
+# MediaMTX v1.22.0 Configuration for Vehicle Analytics
+# Official documentation: https://github.com/bluenviron/mediamtx
+# Verified against MediaMTX v1.22.0 default schema.
+
+###############################################
+# Global settings -> Logging
+###############################################
+logLevel: info
+logDestinations: [stdout]
+logStructured: false
+
+###############################################
+# Global settings -> RTSP server
+###############################################
+rtsp: true
+rtspTransports: [tcp, udp]
+rtspEncryption: "no"
+rtspAddress: :8554
+
+###############################################
+# Global settings -> Browser WebRTC (Low-Latency)
+###############################################
+webrtc: true
+webrtcAddress: :8889
+webrtcEncryption: false
+webrtcAllowOrigins: ["http://127.0.0.1:5173", "http://localhost:5173", "http://127.0.0.1:4173", "http://localhost:4173", "http://127.0.0.1:8000", "http://localhost:8000"]
+webrtcLocalUDPAddress: :8189
+webrtcLocalTCPAddress: :8189
+webrtcIPsFromInterfaces: true
+webrtcAdditionalHosts: ["127.0.0.1"]
+webrtcICEServers2: []
+webrtcHandshakeTimeout: 10s
+webrtcTrackGatherTimeout: 2s
+
+###############################################
+# Global settings -> Disable unused servers
+###############################################
+api: false
+metrics: false
+pprof: false
+playback: false
+rtmp: false
+hls: false
+srt: false
+moq: false
+
+###############################################
+# Stream paths
+###############################################
+paths:
+  traffic:
+    # Expects a publisher (e.g., FFmpeg) pushing to rtsp://127.0.0.1:8554/traffic
+    # Clients (OpenCV / GStreamer) read from rtsp://127.0.0.1:8554/traffic
+    source: publisher

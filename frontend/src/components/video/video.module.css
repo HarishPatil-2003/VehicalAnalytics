@@ -1,0 +1,185 @@
+.playerCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+}
+
+.stageBox {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 290px;
+  max-height: 440px;
+  border-radius: var(--radius-md);
+  background: #0d1018;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--neu-inset);
+  overflow: hidden;
+}
+
+.videoEl {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  background: #0d1018;
+}
+
+.overlayCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.playerStatusBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.statusChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.24rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-panel-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.hudTop {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.7rem;
+  right: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.hudChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.56rem;
+  border-radius: var(--radius-pill);
+  background: rgba(15, 18, 30, 0.76);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.69rem;
+  font-weight: 600;
+  backdrop-filter: blur(8px);
+}
+
+.emptyStage {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1rem;
+}
+
+.timelineRow {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.seekSlider {
+  flex: 1;
+  accent-color: var(--accent-primary);
+  cursor: pointer;
+  height: 6px;
+}
+
+.timeReadout {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.controlsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.controlCluster {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.volumeSlider {
+  width: 78px;
+  accent-color: var(--accent-primary);
+  cursor: pointer;
+}
+
+.speedSelect {
+  height: 31px;
+  padding: 0 0.45rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-input);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.overlayToggleBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.38rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-panel-elevated);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--neu-inset);
+}
+
+.toggleChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  padding: 0.24rem 0.55rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-panel);
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.toggleChipActive {
+  background: var(--accent-primary-soft);
+  color: var(--accent-primary);
+  border-color: var(--border-focus);
+}
+
+[data-theme='dark'] .toggleChipActive {
+  color: #b5b0ff;
+}

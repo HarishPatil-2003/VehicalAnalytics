@@ -1,0 +1,12 @@
+# Backend API dependency subset (aligned with root requirements.txt)
+fastapi==0.165.0
+httpx==0.29.0
+psycopg==3.3.9
+psycopg-binary==3.3.9
+psycopg-pool==3.3.3
+pydantic==2.14.4
+python-dotenv==1.2.4
+python-multipart==0.0.34
+SQLAlchemy==2.1.9
+uvicorn==0.55.0
+websockets==17.4

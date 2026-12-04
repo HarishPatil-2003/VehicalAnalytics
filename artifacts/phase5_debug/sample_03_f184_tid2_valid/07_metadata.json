@@ -1,0 +1,49 @@
+{
+  "sample_name": "sample_03_f184_tid2_valid",
+  "frame_index": 184,
+  "track_id": 2,
+  "vehicle_class": "Car",
+  "detection_confidence": 0.4283,
+  "bbox_xyxy": [
+    155.1,
+    1.58,
+    267.3,
+    41.26
+  ],
+  "crop_shape_hw": [
+    41,
+    113
+  ],
+  "segmentation_quality": {
+    "is_valid": true,
+    "reason": "valid",
+    "body_pixel_count": 3662,
+    "crop_pixel_count": 4633,
+    "body_area_ratio": 0.790416576732139,
+    "max_body_confidence": 0.32994335889816284,
+    "body_bbox_xyxy": [
+      5,
+      0,
+      105,
+      41
+    ],
+    "connected_components": 1,
+    "largest_component_ratio": 1.0
+  },
+  "detected_parts": [
+    {
+      "class_name": "front_bumper",
+      "role": "painted_body",
+      "confidence": 0.3299,
+      "pixels": 3662
+    }
+  ],
+  "classifier_called": true,
+  "frame_color": "Unknown",
+  "frame_confidence": 0.0,
+  "aggregated_color": "Unknown",
+  "aggregated_confidence": 0.0,
+  "valid_sample_count": 0,
+  "total_observations": 2,
+  "top_probabilities": {}
+}

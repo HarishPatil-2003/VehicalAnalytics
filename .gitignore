@@ -1,0 +1,74 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Node.js & Frontend build outputs
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+build/
+*.local
+
+# Environment secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Model weights & OpenVINO / ONNX exported artifacts (keep models/README.md)
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/**/*.xml
+models/**/*.bin
+models/**/*.engine
+models/**/*.weights
+models/**/*.tflite
+*_openvino_model/
+
+# Temporary video / media files
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+*.ts
+*.h264
+*.h265
+*.jpg
+*.jpeg
+*.png
+!docs/screenshots/*.png
+!docs/screenshots/*.jpg
+
+# Logs & runtime outputs
+*.log
+*.tmp
+*.temp
+logs/
+/runs/
+videos/uploads/
+videos/output/lab_runs/
+
+# Testing & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo

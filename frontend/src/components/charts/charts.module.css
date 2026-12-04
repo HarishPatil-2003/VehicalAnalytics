@@ -1,0 +1,261 @@
+/* Shared Premium Analytics Chart Styling */
+
+.tooltipCard {
+  background-color: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  box-shadow: var(--shadow-panel-hover);
+  padding: 0.65rem 0.85rem;
+  min-width: 178px;
+  max-width: 265px;
+  color: var(--text-primary);
+}
+
+.tooltipHeader {
+  font-family: var(--font-display);
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.38rem;
+  padding-bottom: 0.34rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.tooltipSub {
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  color: var(--text-muted);
+  margin-top: 0.12rem;
+}
+
+.tooltipList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.28rem;
+}
+
+.tooltipRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.76rem;
+}
+
+.tooltipSeries {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.42rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.tooltipDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(116, 123, 140, 0.28);
+}
+
+.tooltipValGroup {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.32rem;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tooltipVal {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.tooltipShare {
+  font-size: 0.69rem;
+  color: var(--text-muted);
+}
+
+.tooltipFooter {
+  margin-top: 0.4rem;
+  padding-top: 0.34rem;
+  border-top: 1px dashed var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Custom Clean Chart Legends */
+.inlineLegend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.95rem;
+  flex-wrap: wrap;
+  margin-top: 0.25rem;
+}
+
+.inlineLegendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.inlineLegendSwatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+/* Donut + Compact External Legend Layout */
+.donutLayout {
+  display: grid;
+  grid-template-columns: minmax(175px, 1.05fr) minmax(150px, 1fr);
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+@media (max-width: 560px) {
+  .donutLayout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.donutStage {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donutCenterSummary {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  text-align: center;
+}
+
+.donutCenterNum {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 700;
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.donutCenterLabel {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-top: 0.14rem;
+}
+
+.legendList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.38rem 0.6rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-panel-elevated);
+  font-size: 0.77rem;
+}
+
+.legendLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.46rem;
+  min-width: 0;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(116, 123, 140, 0.35);
+}
+
+.legendDotUnknown {
+  border-style: dashed;
+  border-color: var(--status-warning);
+  background-color: transparent !important;
+}
+
+.legendRight {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.legendCount {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.legendPct {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+/* Segmented Neumorphic Chart Toggle Group */
+.segmentedGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.2rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-control);
+  box-shadow: var(--neu-inset);
+}
+
+.segmentBtn {
+  height: 26px;
+  padding: 0 0.68rem;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.74rem;
+  font-weight: 600;
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease;
+}
+
+.segmentBtn:hover {
+  color: var(--text-primary);
+}
+
+.segmentBtnActive {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+  box-shadow: var(--neu-nav-active);
+}

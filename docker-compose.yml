@@ -1,0 +1,32 @@
+# Optional local container configuration for supporting infrastructure
+# (PostgreSQL and MediaMTX RTSP server).
+# Note: Local native installations on Windows 11 are used as the primary
+# development setup in Phase 1; Docker is provided only as an optional template.
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: vehicle-analytics-postgres
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me}
+      POSTGRES_DB: ${POSTGRES_DB:-vehicle_analytics}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  mediamtx:
+    image: bluenviron/mediamtx:latest
+    container_name: vehicle-analytics-mediamtx
+    ports:
+      - "8554:8554"
+      - "8888:8888"
+      - "8889:8889"
+    volumes:
+      - ./video-ingestion/mediamtx.yml:/mediamtx.yml:ro
+    restart: unless-stopped
+
+volumes:
+  postgres_data:

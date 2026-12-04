@@ -1,0 +1,19 @@
+description: MobileNetV3-Large trained strictly on segmented painted-body vehicle cutouts
+task: classify
+architecture: mobilenet_v3_large
+dataset: WandererGuy/vehicle-color-classification-dataset (carparts-seg filtered)
+imgsz:
+- 160
+- 160
+names:
+  0: black
+  1: blue
+  2: brown
+  3: green
+  4: grey
+  5: orange
+  6: pink
+  7: purple
+  8: red
+  9: white
+  10: yellow

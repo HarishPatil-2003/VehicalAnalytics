@@ -1,0 +1,55 @@
+{
+  "sample_name": "sample_05_f227_tid4_valid",
+  "frame_index": 227,
+  "track_id": 4,
+  "vehicle_class": "Car",
+  "detection_confidence": 0.5,
+  "bbox_xyxy": [
+    69.41,
+    397.09,
+    221.42,
+    431.84
+  ],
+  "crop_shape_hw": [
+    35,
+    153
+  ],
+  "segmentation_quality": {
+    "is_valid": true,
+    "reason": "valid",
+    "body_pixel_count": 4053,
+    "crop_pixel_count": 5355,
+    "body_area_ratio": 0.7568627450980392,
+    "max_body_confidence": 0.30494940280914307,
+    "body_bbox_xyxy": [
+      2,
+      0,
+      153,
+      35
+    ],
+    "connected_components": 2,
+    "largest_component_ratio": 0.994325191216383
+  },
+  "detected_parts": [
+    {
+      "class_name": "back_door",
+      "role": "painted_body",
+      "confidence": 0.3049,
+      "pixels": 4053
+    }
+  ],
+  "classifier_called": true,
+  "frame_color": "White",
+  "frame_confidence": 0.7992,
+  "aggregated_color": "White",
+  "aggregated_confidence": 0.7992,
+  "valid_sample_count": 1,
+  "total_observations": 1,
+  "top_probabilities": {
+    "White": 0.7992,
+    "Grey": 0.0535,
+    "Pink": 0.0479,
+    "Orange": 0.0219,
+    "Green": 0.0175
+  }
+}

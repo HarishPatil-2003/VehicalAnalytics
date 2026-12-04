@@ -1,0 +1,61 @@
+{
+  "sample_name": "sample_04_f195_tid3_valid",
+  "frame_index": 195,
+  "track_id": 3,
+  "vehicle_class": "Car",
+  "detection_confidence": 0.7833,
+  "bbox_xyxy": [
+    305.47,
+    295.33,
+    516.36,
+    423.37
+  ],
+  "crop_shape_hw": [
+    129,
+    212
+  ],
+  "segmentation_quality": {
+    "is_valid": true,
+    "reason": "valid",
+    "body_pixel_count": 4115,
+    "crop_pixel_count": 27348,
+    "body_area_ratio": 0.15046804153868656,
+    "max_body_confidence": 0.42437833547592163,
+    "body_bbox_xyxy": [
+      56,
+      91,
+      168,
+      129
+    ],
+    "connected_components": 1,
+    "largest_component_ratio": 1.0
+  },
+  "detected_parts": [
+    {
+      "class_name": "front_glass",
+      "role": "excluded",
+      "confidence": 0.9239,
+      "pixels": 6194
+    },
+    {
+      "class_name": "hood",
+      "role": "painted_body",
+      "confidence": 0.4244,
+      "pixels": 4174
+    }
+  ],
+  "classifier_called": true,
+  "frame_color": "Red",
+  "frame_confidence": 0.8311,
+  "aggregated_color": "Red",
+  "aggregated_confidence": 0.8311,
+  "valid_sample_count": 1,
+  "total_observations": 5,
+  "top_probabilities": {
+    "Red": 0.8311,
+    "Pink": 0.1152,
+    "Orange": 0.0185,
+    "Yellow": 0.0126,
+    "White": 0.0088
+  }
+}

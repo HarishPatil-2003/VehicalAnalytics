@@ -1,0 +1,61 @@
+{
+  "sample_name": "sample_02_f073_tid1_valid",
+  "frame_index": 73,
+  "track_id": 1,
+  "vehicle_class": "Car",
+  "detection_confidence": 0.4739,
+  "bbox_xyxy": [
+    259.05,
+    165.34,
+    478.02,
+    417.17
+  ],
+  "crop_shape_hw": [
+    253,
+    220
+  ],
+  "segmentation_quality": {
+    "is_valid": true,
+    "reason": "valid",
+    "body_pixel_count": 24904,
+    "crop_pixel_count": 55660,
+    "body_area_ratio": 0.4474308300395257,
+    "max_body_confidence": 0.5637850761413574,
+    "body_bbox_xyxy": [
+      47,
+      47,
+      199,
+      253
+    ],
+    "connected_components": 8,
+    "largest_component_ratio": 0.9851429489238677
+  },
+  "detected_parts": [
+    {
+      "class_name": "hood",
+      "role": "painted_body",
+      "confidence": 0.5638,
+      "pixels": 25341
+    },
+    {
+      "class_name": "back_glass",
+      "role": "excluded",
+      "confidence": 0.5248,
+      "pixels": 3774
+    }
+  ],
+  "classifier_called": true,
+  "frame_color": "White",
+  "frame_confidence": 0.8544,
+  "aggregated_color": "White",
+  "aggregated_confidence": 0.8544,
+  "valid_sample_count": 1,
+  "total_observations": 3,
+  "top_probabilities": {
+    "White": 0.8544,
+    "Grey": 0.0424,
+    "Black": 0.0269,
+    "Brown": 0.0223,
+    "Yellow": 0.0116
+  }
+}

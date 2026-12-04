@@ -1,0 +1,56 @@
+{
+  "sample_name": "sample_01_f066_tid1_invalid",
+  "frame_index": 66,
+  "track_id": 1,
+  "vehicle_class": "Car",
+  "detection_confidence": 0.3335,
+  "bbox_xyxy": [
+    277.33,
+    245.98,
+    480.94,
+    429.68
+  ],
+  "crop_shape_hw": [
+    185,
+    204
+  ],
+  "segmentation_quality": {
+    "is_valid": false,
+    "reason": "empty_body_mask",
+    "body_pixel_count": 0,
+    "crop_pixel_count": 37740,
+    "body_area_ratio": 0.0,
+    "max_body_confidence": 0.0,
+    "body_bbox_xyxy": null,
+    "connected_components": 0,
+    "largest_component_ratio": 0.0
+  },
+  "detected_parts": [
+    {
+      "class_name": "back_glass",
+      "role": "excluded",
+      "confidence": 0.642,
+      "pixels": 5464
+    },
+    {
+      "class_name": "front_light",
+      "role": "excluded",
+      "confidence": 0.6409,
+      "pixels": 265
+    },
+    {
+      "class_name": "front_glass",
+      "role": "excluded",
+      "confidence": 0.2049,
+      "pixels": 5500
+    }
+  ],
+  "classifier_called": false,
+  "frame_color": "Unknown",
+  "frame_confidence": 0.0,
+  "aggregated_color": "Unknown",
+  "aggregated_confidence": 0.0,
+  "valid_sample_count": 0,
+  "total_observations": 1,
+  "top_probabilities": {}
+}

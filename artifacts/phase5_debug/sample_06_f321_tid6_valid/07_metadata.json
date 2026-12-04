@@ -1,0 +1,61 @@
+{
+  "sample_name": "sample_06_f321_tid6_valid",
+  "frame_index": 321,
+  "track_id": 6,
+  "vehicle_class": "Car",
+  "detection_confidence": 0.2996,
+  "bbox_xyxy": [
+    177.76,
+    1.3,
+    325.27,
+    111.03
+  ],
+  "crop_shape_hw": [
+    111,
+    149
+  ],
+  "segmentation_quality": {
+    "is_valid": true,
+    "reason": "valid",
+    "body_pixel_count": 8384,
+    "crop_pixel_count": 16539,
+    "body_area_ratio": 0.5069230304129633,
+    "max_body_confidence": 0.6202647686004639,
+    "body_bbox_xyxy": [
+      0,
+      19,
+      127,
+      111
+    ],
+    "connected_components": 5,
+    "largest_component_ratio": 0.9973759541984732
+  },
+  "detected_parts": [
+    {
+      "class_name": "front_bumper",
+      "role": "painted_body",
+      "confidence": 0.6203,
+      "pixels": 8469
+    },
+    {
+      "class_name": "front_light",
+      "role": "excluded",
+      "confidence": 0.328,
+      "pixels": 445
+    }
+  ],
+  "classifier_called": true,
+  "frame_color": "White",
+  "frame_confidence": 0.8886,
+  "aggregated_color": "White",
+  "aggregated_confidence": 0.8886,
+  "valid_sample_count": 1,
+  "total_observations": 1,
+  "top_probabilities": {
+    "White": 0.8886,
+    "Grey": 0.0532,
+    "Pink": 0.02,
+    "Purple": 0.0118,
+    "Orange": 0.0106
+  }
+}
